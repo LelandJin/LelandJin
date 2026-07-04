@@ -1,20 +1,18 @@
-### Hi there 👋
+# Hi there, I'm Leland Jin 👋
+
+[![README CI](https://github.com/LelandJin/LelandJin/actions/workflows/readme-ci.yml/badge.svg)](https://github.com/LelandJin/LelandJin/actions/workflows/readme-ci.yml)
+
+Welcome to my GitHub profile. I use this space to highlight the projects, tools, and technologies I am exploring.
+
+## GitHub activity
 
 [![Leland Jin's GitHub stats](https://github-readme-stats.vercel.app/api?username=lelandjin&theme=tokyonight&show_icons=true)](https://github.com/LelandJin)
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lelandjin&theme=tokyonight&show_icons=true)](https://github.com/LelandJin)
 
-<!--
-**LelandJin/LelandJin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I would improve next
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Add a short bio that explains what you are building or learning right now.
+- Link to two or three featured repositories with one-line descriptions.
+- Add contact links such as a portfolio, LinkedIn, or email if you want recruiters or collaborators to reach you.
+- Keep the automated README checks green so broken profile links are caught before merge.
