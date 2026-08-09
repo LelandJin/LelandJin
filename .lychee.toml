@@ -1,4 +1,5 @@
 accept = [200, 206, 429]
+exclude = ["^https://github-readme-stats\\.vercel\\.app/"]
 timeout = 20
 max_retries = 2
 retry_wait_time = 2
